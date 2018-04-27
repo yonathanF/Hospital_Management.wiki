@@ -21,4 +21,4 @@ python manage.py migrate  #to apply the migrations
 2. Use the SQL code in `HospitalManagement/SqlFiles/create_tabel.sql` to create the custom tables 
 3. Use the SQL code in `HospitalManagement/SqlFiles/insert_dummy_data.sql` to insert dummy data
 4. Start the development server with: `python manage.py runserver`
-5. Go to `localhost:8000`  to access the landing page. See video [here](test.com) for a walk-through. 
+5. Go to `localhost:8000`  to access the landing page. See video [here](https://www.youtube.com/results?search_query=hospital+database+management+system++-+Database+Project) for a walk-through. 
